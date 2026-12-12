@@ -43,8 +43,8 @@
   },
   "resources": [
     {
-      "name": "lei-01",
-      "path": "data/lei-01.csv",
+      "name": "lei-records-01",
+      "path": "data/lei-records-01.csv",
       "title": "LEI records 001GPB6A9XPE8XJICC14 to 213800FCOPKC8S95YQ54",
       "mediatype": "text/csv",
       "encoding": "utf-8",
@@ -137,8 +137,8 @@
       }
     },
     {
-      "name": "lei-02",
-      "path": "data/lei-02.csv",
+      "name": "lei-records-02",
+      "path": "data/lei-records-02.csv",
       "title": "LEI records 213800FCP2F3II7FOZ77 to 213800VG2BVDP2I62S48",
       "mediatype": "text/csv",
       "encoding": "utf-8",
@@ -231,8 +231,8 @@
       }
     },
     {
-      "name": "lei-03",
-      "path": "data/lei-03.csv",
+      "name": "lei-records-03",
+      "path": "data/lei-records-03.csv",
       "title": "LEI records 213800VG2JMMKK1XUW45 to 2549007NZZB2QBWWNH93",
       "mediatype": "text/csv",
       "encoding": "utf-8",
@@ -325,8 +325,8 @@
       }
     },
     {
-      "name": "lei-04",
-      "path": "data/lei-04.csv",
+      "name": "lei-records-04",
+      "path": "data/lei-records-04.csv",
       "title": "LEI records 2549007O04YDIZFB2K91 to 254900L38LTV7R6HK804",
       "mediatype": "text/csv",
       "encoding": "utf-8",
