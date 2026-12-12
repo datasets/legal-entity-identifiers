@@ -1,0 +1,19 @@
+HTTP/2 200 
+date: Sat, 12 Dec 2026 20:41:02 GMT
+x-xss-protection: 1; mode=block
+content-security-policy: default-src 'self'
+last-modified: Sat, 12 Dec 2026 17:26:56 GMT
+etag: "1eba7ed8-662731d87a0e1"
+accept-ranges: bytes
+content-length: 515538648
+vary: Accept-Encoding,User-Agent
+content-type: application/zip
+strict-transport-security: max-age=63072000; includeSubdomains; preload
+x-frame-options: SAMEORIGIN
+x-content-type-options: nosniff
+x-permitted-cross-domain-policies: none
+x-robots-tag: all
+x-download-options: noopen
+set-cookie: SRVNAME=MW01; path=/
+alt-svc: h3=":443"; ma=60
+

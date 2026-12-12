@@ -1,0 +1,14 @@
+{
+  "source_sha256": "3aca3807f6e22608e3212d248f7275082b032044a08b716b504f8841a44a951b",
+  "rows": 3526471,
+  "statuses": {
+    "LAPSED": 1231621,
+    "ISSUED": 2021038,
+    "RETIRED": 264351,
+    "DUPLICATE": 6533,
+    "ANNULLED": 1808,
+    "PENDING_ARCHIVAL": 457,
+    "PENDING_TRANSFER": 663
+  },
+  "parts": 32
+}
