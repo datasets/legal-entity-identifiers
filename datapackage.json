@@ -4989,7 +4989,7 @@
             "type": "text",
             "staticData": [
               {
-                "year": 2014,
+                "year": 2012,
                 "v": 420000,
                 "label": "Grey: all issued that year"
               }
@@ -5004,7 +5004,7 @@
             "type": "text",
             "staticData": [
               {
-                "year": 2014,
+                "year": 2012,
                 "v": 380000,
                 "label": "Black: still current"
               }
