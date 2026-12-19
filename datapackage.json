@@ -419,9 +419,9 @@
       }
     },
     {
-      "name": "lei-records-03",
-      "path": "data/lei-records-03.csv",
-      "title": "LEI records 213800VG2JMMKK1XUW45 to 2549007NZZB2QBWWNH93",
+      "name": "lei-records-03a",
+      "path": "data/lei-records-03a.csv",
+      "title": "LEI records 213800VG2JMMKK1XUW45 to 254900100N388KDNKM30",
       "mediatype": "text/csv",
       "encoding": "utf-8",
       "schema": {
@@ -513,9 +513,197 @@
       }
     },
     {
-      "name": "lei-records-04",
-      "path": "data/lei-records-04.csv",
-      "title": "LEI records 2549007O04YDIZFB2K91 to 254900L38LTV7R6HK804",
+      "name": "lei-records-03b",
+      "path": "data/lei-records-03b.csv",
+      "title": "LEI records 254900100PCILGT9Z353 to 2549007NZZB2QBWWNH93",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "lei",
+            "type": "string",
+            "description": "Legal Entity Identifier: 20 characters (ISO 17442). The first four are the issuing organisation's prefix, the last two check digits."
+          },
+          {
+            "name": "legal_name",
+            "type": "string",
+            "description": "Legal name as registered."
+          },
+          {
+            "name": "legal_jurisdiction",
+            "type": "string",
+            "description": "Jurisdiction of legal formation: ISO 3166-1 country code, or country-subdivision code (e.g. US-DE for Delaware)."
+          },
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Country of the legal address (ISO 3166-1 alpha-2)."
+          },
+          {
+            "name": "city",
+            "type": "string",
+            "description": "City of the legal address, as registered."
+          },
+          {
+            "name": "entity_category",
+            "type": "string",
+            "description": "GENERAL, FUND, BRANCH, SOLE_PROPRIETOR, RESIDENT_GOVERNMENT_ENTITY or INTERNATIONAL_ORGANIZATION; blank if not given."
+          },
+          {
+            "name": "legal_form_code",
+            "type": "string",
+            "description": "ISO 20275 Entity Legal Form (ELF) code; 8888 means a form not on the ELF list."
+          },
+          {
+            "name": "entity_status",
+            "type": "string",
+            "description": "ACTIVE or INACTIVE (the entity, not the LEI registration); NULL as GLEIF writes it where the status is not applicable."
+          },
+          {
+            "name": "entity_creation_date",
+            "type": "date",
+            "description": "Date the entity was created (incorporated), where reported."
+          },
+          {
+            "name": "registration_status",
+            "type": "string",
+            "description": "Status of the LEI: ISSUED (current), LAPSED (not renewed), RETIRED (entity ceased), DUPLICATE, ANNULLED, PENDING_TRANSFER, PENDING_ARCHIVAL."
+          },
+          {
+            "name": "initial_registration_date",
+            "type": "date",
+            "description": "Date the LEI was first issued."
+          },
+          {
+            "name": "last_update_date",
+            "type": "date",
+            "description": "Date the record was last updated."
+          },
+          {
+            "name": "next_renewal_date",
+            "type": "date",
+            "description": "Date the registration is due for renewal; in the past for lapsed LEIs."
+          },
+          {
+            "name": "managing_lou",
+            "type": "string",
+            "description": "LEI of the Local Operating Unit (issuing organisation) that manages the record."
+          },
+          {
+            "name": "registration_authority_id",
+            "type": "string",
+            "description": "GLEIF Registration Authorities List code of the business register the entity is in (e.g. RA000585 for Companies House)."
+          },
+          {
+            "name": "registration_authority_entity_id",
+            "type": "string",
+            "description": "The entity's number in that register (e.g. a company number)."
+          }
+        ],
+        "primaryKey": [
+          "lei"
+        ]
+      }
+    },
+    {
+      "name": "lei-records-04a",
+      "path": "data/lei-records-04a.csv",
+      "title": "LEI records 2549007O04YDIZFB2K91 to 254900ED5JTYXN0Z6385",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "lei",
+            "type": "string",
+            "description": "Legal Entity Identifier: 20 characters (ISO 17442). The first four are the issuing organisation's prefix, the last two check digits."
+          },
+          {
+            "name": "legal_name",
+            "type": "string",
+            "description": "Legal name as registered."
+          },
+          {
+            "name": "legal_jurisdiction",
+            "type": "string",
+            "description": "Jurisdiction of legal formation: ISO 3166-1 country code, or country-subdivision code (e.g. US-DE for Delaware)."
+          },
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Country of the legal address (ISO 3166-1 alpha-2)."
+          },
+          {
+            "name": "city",
+            "type": "string",
+            "description": "City of the legal address, as registered."
+          },
+          {
+            "name": "entity_category",
+            "type": "string",
+            "description": "GENERAL, FUND, BRANCH, SOLE_PROPRIETOR, RESIDENT_GOVERNMENT_ENTITY or INTERNATIONAL_ORGANIZATION; blank if not given."
+          },
+          {
+            "name": "legal_form_code",
+            "type": "string",
+            "description": "ISO 20275 Entity Legal Form (ELF) code; 8888 means a form not on the ELF list."
+          },
+          {
+            "name": "entity_status",
+            "type": "string",
+            "description": "ACTIVE or INACTIVE (the entity, not the LEI registration); NULL as GLEIF writes it where the status is not applicable."
+          },
+          {
+            "name": "entity_creation_date",
+            "type": "date",
+            "description": "Date the entity was created (incorporated), where reported."
+          },
+          {
+            "name": "registration_status",
+            "type": "string",
+            "description": "Status of the LEI: ISSUED (current), LAPSED (not renewed), RETIRED (entity ceased), DUPLICATE, ANNULLED, PENDING_TRANSFER, PENDING_ARCHIVAL."
+          },
+          {
+            "name": "initial_registration_date",
+            "type": "date",
+            "description": "Date the LEI was first issued."
+          },
+          {
+            "name": "last_update_date",
+            "type": "date",
+            "description": "Date the record was last updated."
+          },
+          {
+            "name": "next_renewal_date",
+            "type": "date",
+            "description": "Date the registration is due for renewal; in the past for lapsed LEIs."
+          },
+          {
+            "name": "managing_lou",
+            "type": "string",
+            "description": "LEI of the Local Operating Unit (issuing organisation) that manages the record."
+          },
+          {
+            "name": "registration_authority_id",
+            "type": "string",
+            "description": "GLEIF Registration Authorities List code of the business register the entity is in (e.g. RA000585 for Companies House)."
+          },
+          {
+            "name": "registration_authority_entity_id",
+            "type": "string",
+            "description": "The entity's number in that register (e.g. a company number)."
+          }
+        ],
+        "primaryKey": [
+          "lei"
+        ]
+      }
+    },
+    {
+      "name": "lei-records-04b",
+      "path": "data/lei-records-04b.csv",
+      "title": "LEI records 254900ED5M2HCB66DD41 to 254900L38LTV7R6HK804",
       "mediatype": "text/csv",
       "encoding": "utf-8",
       "schema": {
