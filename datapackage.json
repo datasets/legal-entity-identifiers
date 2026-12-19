@@ -2769,9 +2769,9 @@
       }
     },
     {
-      "name": "lei-16",
-      "path": "data/lei-16.csv",
-      "title": "LEI records 549300V014IO2SJQW231 to 6367009E87L4Z2YM8B76",
+      "name": "lei-16a",
+      "path": "data/lei-16a.csv",
+      "title": "LEI records 549300V014IO2SJQW231 to 549300YP3Z58Y9RHC498",
       "mediatype": "text/csv",
       "encoding": "utf-8",
       "schema": {
@@ -2863,9 +2863,197 @@
       }
     },
     {
-      "name": "lei-17",
-      "path": "data/lei-17.csv",
-      "title": "LEI records 6367009E8I4UWY56O739 to 6488N1P9N40J98NW0W16",
+      "name": "lei-16b",
+      "path": "data/lei-16b.csv",
+      "title": "LEI records 549300YP417R0A7IUZ05 to 6367009E87L4Z2YM8B76",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "lei",
+            "type": "string",
+            "description": "Legal Entity Identifier: 20 characters (ISO 17442). The first four are the issuing organisation's prefix, the last two check digits."
+          },
+          {
+            "name": "legal_name",
+            "type": "string",
+            "description": "Legal name as registered."
+          },
+          {
+            "name": "legal_jurisdiction",
+            "type": "string",
+            "description": "Jurisdiction of legal formation: ISO 3166-1 country code, or country-subdivision code (e.g. US-DE for Delaware)."
+          },
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Country of the legal address (ISO 3166-1 alpha-2)."
+          },
+          {
+            "name": "city",
+            "type": "string",
+            "description": "City of the legal address, as registered."
+          },
+          {
+            "name": "entity_category",
+            "type": "string",
+            "description": "GENERAL, FUND, BRANCH, SOLE_PROPRIETOR, RESIDENT_GOVERNMENT_ENTITY or INTERNATIONAL_ORGANIZATION; blank if not given."
+          },
+          {
+            "name": "legal_form_code",
+            "type": "string",
+            "description": "ISO 20275 Entity Legal Form (ELF) code; 8888 means a form not on the ELF list."
+          },
+          {
+            "name": "entity_status",
+            "type": "string",
+            "description": "ACTIVE or INACTIVE (the entity, not the LEI registration); NULL as GLEIF writes it where the status is not applicable."
+          },
+          {
+            "name": "entity_creation_date",
+            "type": "date",
+            "description": "Date the entity was created (incorporated), where reported."
+          },
+          {
+            "name": "registration_status",
+            "type": "string",
+            "description": "Status of the LEI: ISSUED (current), LAPSED (not renewed), RETIRED (entity ceased), DUPLICATE, ANNULLED, PENDING_TRANSFER, PENDING_ARCHIVAL."
+          },
+          {
+            "name": "initial_registration_date",
+            "type": "date",
+            "description": "Date the LEI was first issued."
+          },
+          {
+            "name": "last_update_date",
+            "type": "date",
+            "description": "Date the record was last updated."
+          },
+          {
+            "name": "next_renewal_date",
+            "type": "date",
+            "description": "Date the registration is due for renewal; in the past for lapsed LEIs."
+          },
+          {
+            "name": "managing_lou",
+            "type": "string",
+            "description": "LEI of the Local Operating Unit (issuing organisation) that manages the record."
+          },
+          {
+            "name": "registration_authority_id",
+            "type": "string",
+            "description": "GLEIF Registration Authorities List code of the business register the entity is in (e.g. RA000585 for Companies House)."
+          },
+          {
+            "name": "registration_authority_entity_id",
+            "type": "string",
+            "description": "The entity's number in that register (e.g. a company number)."
+          }
+        ],
+        "primaryKey": [
+          "lei"
+        ]
+      }
+    },
+    {
+      "name": "lei-17a",
+      "path": "data/lei-17a.csv",
+      "title": "LEI records 6367009E8I4UWY56O739 to 648800VS0H3TLE7QMB64",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "lei",
+            "type": "string",
+            "description": "Legal Entity Identifier: 20 characters (ISO 17442). The first four are the issuing organisation's prefix, the last two check digits."
+          },
+          {
+            "name": "legal_name",
+            "type": "string",
+            "description": "Legal name as registered."
+          },
+          {
+            "name": "legal_jurisdiction",
+            "type": "string",
+            "description": "Jurisdiction of legal formation: ISO 3166-1 country code, or country-subdivision code (e.g. US-DE for Delaware)."
+          },
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Country of the legal address (ISO 3166-1 alpha-2)."
+          },
+          {
+            "name": "city",
+            "type": "string",
+            "description": "City of the legal address, as registered."
+          },
+          {
+            "name": "entity_category",
+            "type": "string",
+            "description": "GENERAL, FUND, BRANCH, SOLE_PROPRIETOR, RESIDENT_GOVERNMENT_ENTITY or INTERNATIONAL_ORGANIZATION; blank if not given."
+          },
+          {
+            "name": "legal_form_code",
+            "type": "string",
+            "description": "ISO 20275 Entity Legal Form (ELF) code; 8888 means a form not on the ELF list."
+          },
+          {
+            "name": "entity_status",
+            "type": "string",
+            "description": "ACTIVE or INACTIVE (the entity, not the LEI registration); NULL as GLEIF writes it where the status is not applicable."
+          },
+          {
+            "name": "entity_creation_date",
+            "type": "date",
+            "description": "Date the entity was created (incorporated), where reported."
+          },
+          {
+            "name": "registration_status",
+            "type": "string",
+            "description": "Status of the LEI: ISSUED (current), LAPSED (not renewed), RETIRED (entity ceased), DUPLICATE, ANNULLED, PENDING_TRANSFER, PENDING_ARCHIVAL."
+          },
+          {
+            "name": "initial_registration_date",
+            "type": "date",
+            "description": "Date the LEI was first issued."
+          },
+          {
+            "name": "last_update_date",
+            "type": "date",
+            "description": "Date the record was last updated."
+          },
+          {
+            "name": "next_renewal_date",
+            "type": "date",
+            "description": "Date the registration is due for renewal; in the past for lapsed LEIs."
+          },
+          {
+            "name": "managing_lou",
+            "type": "string",
+            "description": "LEI of the Local Operating Unit (issuing organisation) that manages the record."
+          },
+          {
+            "name": "registration_authority_id",
+            "type": "string",
+            "description": "GLEIF Registration Authorities List code of the business register the entity is in (e.g. RA000585 for Companies House)."
+          },
+          {
+            "name": "registration_authority_entity_id",
+            "type": "string",
+            "description": "The entity's number in that register (e.g. a company number)."
+          }
+        ],
+        "primaryKey": [
+          "lei"
+        ]
+      }
+    },
+    {
+      "name": "lei-17b",
+      "path": "data/lei-17b.csv",
+      "title": "LEI records 648800VS0OFCKR3KHO35 to 6488N1P9N40J98NW0W16",
       "mediatype": "text/csv",
       "encoding": "utf-8",
       "schema": {
