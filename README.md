@@ -9,7 +9,7 @@ A Legal Entity Identifier (LEI) is a 20-character code that identifies a company
 
 ## Data
 
-- `data/lei-records-01.csv` to `data/lei-records-04.csv`, then `data/lei-05.csv` to `data/lei-32.csv` (some split in two, such as `lei-26a.csv` and `lei-26b.csv`): one row per LEI (3,526,471), sorted by LEI and split into files of 20 MB or less; `data/partitions.csv` says which LEIs each file holds.
+- `data/lei-records-01a.csv` through `data/lei-32.csv` (51 files): one row per LEI (3,526,471), sorted by LEI and split into files of 20 MB or less; `data/partitions.csv` lists the files in order and which LEIs each holds.
 - `data/registrations-by-year.csv`: LEIs first issued each year since 2012, and how many are still current.
 - `data/leis-by-country.csv`: LEIs by country of legal address and status.
 
